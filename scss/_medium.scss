@@ -1,0 +1,20 @@
+
+#headerWrapper {
+    header {
+        padding: 2rem $gutter;
+
+        h1 {
+            font-size: 2rem;
+        }
+    }
+}
+
+div.allcards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $gutter;
+
+    section {
+        flex-basis: calc(50% - ($gutter / 2));
+    }
+}

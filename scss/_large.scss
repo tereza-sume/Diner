@@ -1,0 +1,29 @@
+header,
+nav,
+main,
+footer {
+    max-width: 1600px;
+    margin: auto;
+}
+
+
+#myButton {
+    display: none;
+}
+
+ul.menuLinks,
+ul.menuLinks.open {
+    display: flex;
+    justify-content: flex-end;
+}
+
+ul.menuLinks a:hover {
+    background-color: $color-primary;
+}
+
+div.allcards {
+
+    section {
+        flex-basis: calc(33.3333% - (($gutter * 2)/3));
+    }
+}
